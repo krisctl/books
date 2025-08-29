@@ -1,0 +1,12 @@
+app:
+  serviceName: "rest-books-api"
+  host: "127.0.0.1"
+  port: 8090
+db:
+  dataSourceUrl: "test.db"
+  connectionPool:
+    maxOpenConnections: 30
+    maxIdleConnections: 10
+    maxIdleTime: 30
+    maxLifeTime: 3600
+    timeout: 30
